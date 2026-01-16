@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BossPhone | متجر الهواتف الذكية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        body { font-family: 'Cairo', sans-serif; background-color: #050505; color: white; }
+        .neon-border { border: 1px solid #39FF14; box-shadow: 0 0 10px #39FF14; }
+        .neon-text { color: #39FF14; text-shadow: 0 0 5px #39FF14; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .product-card:hover { transform: translateY(-10px); transition: all 0.3s ease; border-color: #39FF14; }
+    </style>
+</head>
+<body>
+
+    <nav class="glass sticky top-0 z-50 px-6 py-4 flex justify-between items-center border-b border-green-900/30">
+        <div class="text-2xl font-bold neon-text animate__animated animate__fadeInRight">NEO<span class="text-white">PHONE</span></div>
+        
+        <div class="hidden md:flex items-center bg-zinc-900 rounded-full px-4 py-2 border border-zinc-800 focus-within:border-green-500 transition-all">
+            <i data-lucide="search" class="w-5 h-5 text-gray-400"></i>
+            <input type="text" placeholder="ابحث عن هاتفك الجديد..." class="bg-transparent border-none outline-none pr-3 text-sm w-64 text-white">
+        </div>
+
+        <div class="flex items-center gap-6 animate__animated animate__fadeInLeft">
+            <div class="relative cursor-pointer">
+                <i data-lucide="shopping-cart" class="w-6 h-6 hover:text-green-400"></i>
+                <span class="absolute -top-2 -left-2 bg-green-500 text-black text-xs font-bold px-1.5 rounded-full">3</span>
+            </div>
+            <i data-lucide="user" class="w-6 h-6 cursor-pointer hover:text-green-400"></i>
+            <i data-lucide="menu" class="md:hidden w-6 h-6 cursor-pointer"></i>
+        </div>
+    </nav>
+
+    <header class="relative h-[500px] flex items-center justify-center overflow-hidden border-b border-green-500/20">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
+            <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&q=80&w=2000" alt="Hero" class="w-full h-full object-cover opacity-40">
+        </div>
+        <div class="relative z-10 text-center px-4 animate__animated animate__zoomIn">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">مستقبل الهواتف <span class="neon-text">بين يديك</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl mb-8">أحدث التقنيات بأفضل الأسعار وبضمان حقيقي.</p>
+            <button class="bg-green-500 text-black px-8 py-3 rounded-full font-bold text-lg hover:bg-green-400 hover:scale-105 transition-all shadow-[0_0_20px_#39FF14]">تحدث الآن</button>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-20">
+        <div class="flex justify-between items-center mb-12">
+            <h2 class="text-3xl font-bold flex items-center gap-3">
+                <i data-lucide="smartphone" class="text-green-500"></i> أحدث الإصدارات
+            </h2>
+            <div class="h-1 flex-grow mx-6 bg-gradient-to-l from-green-500/50 to-transparent rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="product-card glass rounded-2xl overflow-hidden p-4 group">
+                <div class="relative h-64 mb-4 rounded-xl overflow-hidden bg-zinc-900">
+                    <img src="https://images.unsplash.com/photo-1592890288564-76628a30a657?auto=format&fit=crop&q=80&w=600" alt="Phone" class="w-full h-full object-contain p-4 group-hover:scale-110 transition-transform">
+                    <span class="absolute top-2 right-2 bg-black/70 text-green-400 text-xs px-2 py-1 rounded border border-green-500/50">وصل حديثاً</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">إكس برو ماكس نيون</h3>
+                <p class="text-gray-500 text-sm mb-4">ذاكرة 512 جيجا - شاشة OLED - معالج متطور</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold neon-text">4,500 <small class="text-xs">ر.س</small></span>
+                    <button class="bg-zinc-800 p-2 rounded-lg hover:bg-green-500 hover:text-black transition-colors">
+                        <i data-lucide="plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card glass rounded-2xl overflow-hidden p-4 group">
+                <div class="relative h-64 mb-4 rounded-xl overflow-hidden bg-zinc-900">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=600" alt="Phone" class="w-full h-full object-contain p-4 group-hover:scale-110 transition-transform">
+                </div>
+                <h3 class="text-xl font-bold mb-2">نيو فيوتشر S24</h3>
+                <p class="text-gray-500 text-sm mb-4">كاميرا 200 ميجابكسل - بطارية تدوم طويلاً</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold neon-text">3,200 <small class="text-xs">ر.س</small></span>
+                    <button class="bg-zinc-800 p-2 rounded-lg hover:bg-green-500 hover:text-black transition-colors">
+                        <i data-lucide="plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card glass rounded-2xl overflow-hidden p-4 group">
+                <div class="relative h-64 mb-4 rounded-xl overflow-hidden bg-zinc-900">
+                    <img src="https://images.unsplash.com/photo-1556656793-062ff987b50d?auto=format&fit=crop&q=80&w=600" alt="Phone" class="w-full h-full object-contain p-4 group-hover:scale-110 transition-transform">
+                </div>
+                <h3 class="text-xl font-bold mb-2">ألترا لايت Z</h3>
+                <p class="text-gray-500 text-sm mb-4">أنحف هاتف في العالم - وزن خفيف جداً</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold neon-text">2,100 <small class="text-xs">ر.س</small></span>
+                    <button class="bg-zinc-800 p-2 rounded-lg hover:bg-green-500 hover:text-black transition-colors">
+                        <i data-lucide="plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card glass rounded-2xl overflow-hidden p-4 group">
+                <div class="relative h-64 mb-4 rounded-xl overflow-hidden bg-zinc-900">
+                    <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&q=80&w=600" alt="Phone" class="w-full h-full object-contain p-4 group-hover:scale-110 transition-transform">
+                </div>
+                <h3 class="text-xl font-bold mb-2">فانتوم بلاك إيديشين</h3>
+                <p class="text-gray-500 text-sm mb-4">إصدار محدود - لون أسود مطفي فخم</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold neon-text">5,900 <small class="text-xs">ر.س</small></span>
+                    <button class="bg-zinc-800 p-2 rounded-lg hover:bg-green-500 hover:text-black transition-colors">
+                        <i data-lucide="plus"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-zinc-950 border-t border-green-900/50 py-10 text-center">
+    <p class="text-gray-500 mb-4 font-bold">© 2026 NEO<span class="text-green-500">PHONE</span> - جميع الحقوق محفوظة</p>
+    
+    <div class="flex justify-center gap-6">
+    <a href="https://www.instagram.com/bosswdgliba?igsh=MXhrbDZ5dzJyOXJ6OQ==" target="_blank" class="text-white hover:text-green-400 transition-colors">
+    <i data-lucide="instagram" class="w-6 h-6"></i>
+    </a>
+    
+    <a href="https://twitter.com/YOUR_USERNAME" target="_blank" class="text-white hover:text-green-400 transition-colors">
+    <i data-lucide="twitter" class="w-6 h-6"></i>
+    </a>
+    
+    <a href="https://www.facebook.com/boss.wd.gliba" target="_blank" class="text-white hover:text-green-400 transition-colors">
+    <i data-lucide="facebook" class="w-6 h-6"></i>
+    </a>
+    </div>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
